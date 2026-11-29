@@ -35,10 +35,10 @@ export const ARTIST_INFO = {
   shortName: 'C. Sánchez de Ágreda',
   role: 'VISUAL ARTIST',
   years: '2026–2027',
-  pdfPath: '/PORTFOLIO.pdf',
+  pdfPath: './PORTFOLIO.pdf',
   pdfDownloadName: 'Carlota_Sanchez_de_Agreda_Portfolio_2026_2027.pdf',
-  heroBg: '/assets/hero/hero-bg.webp',
-  portrait: '/assets/about/carlota-portrait.webp',
+  heroBg: './assets/hero/hero-bg.webp',
+  portrait: './assets/about/carlota-portrait.webp',
   bioParagraphs: [
     'Soy Carlota, una estudiante de Bellas Artes, con una profunda pasión por materializar ideas y crear obras con una conceptualización. La multidisciplinariedad de mi área de estudio me ha permitido investigar y trabajar desde artes manuales hasta artes más gráficas.',
     'Considero la creatividad como un pensamiento y una manera de conectar con el mundo. Me interesa la exploración con imágenes como herramienta de comunicación así cómo la construcción de universos visuales a través de referencias.',
@@ -100,7 +100,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Cubierta y contraguarda',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-cover.webp',
+      image: './assets/projects/illustrations/shalott-cover.webp',
       caption:
         'Cubierta en acabado piel oscura con estampado dorado para la maquetación ficticia del poemario La Dama de Shalott.',
       aspect: 'portrait',
@@ -111,7 +111,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Cubierta y contraguarda',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-endpaper.webp',
+      image: './assets/projects/illustrations/shalott-endpaper.webp',
       caption:
         'Guarda interior con motivo damasco oscuro inspirada en la estética prerrafaelita y medievalista.',
       aspect: 'portrait',
@@ -122,7 +122,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Presentación física ficticia',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-mockup.webp',
+      image: './assets/projects/illustrations/shalott-mockup.webp',
       caption:
         'Maquetación ficticia y volumen encuadernado de Lady of Shalott de Alfred Tennyson.',
       aspect: 'landscape',
@@ -135,7 +135,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Poemario Ilustrado · Parte I',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-illus-01.webp',
+      image: './assets/projects/illustrations/shalott-illus-01.webp',
       caption:
         'Ilustración original inspirada en el medievalismo y los versos de Alfred Tennyson.',
       aspect: 'portrait',
@@ -146,7 +146,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Versos originales · Parte I',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-poem-01.webp',
+      image: './assets/projects/illustrations/shalott-poem-01.webp',
       caption:
         'Pliego interior con la primera parte del poema de Alfred Tennyson en inglés acompañada de detalles de estandarte.',
       aspect: 'portrait',
@@ -157,7 +157,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Poemario Ilustrado · Parte II',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-illus-02.webp',
+      image: './assets/projects/illustrations/shalott-illus-02.webp',
       caption:
         'Composición interior de la Dama en su estancia, evocando el trazo prerrafaelita.',
       aspect: 'portrait',
@@ -168,7 +168,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Versos originales · Parte II',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-poem-02.webp',
+      image: './assets/projects/illustrations/shalott-poem-02.webp',
       caption:
         'Pliego interior con la segunda parte del poema original en inglés.',
       aspect: 'portrait',
@@ -179,7 +179,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Poemario Ilustrado · Parte III',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-illus-03.webp',
+      image: './assets/projects/illustrations/shalott-illus-03.webp',
       caption:
         'Estudio medievalista del caballero Sir Lancelot a caballo entre los campos de Camelot.',
       aspect: 'portrait',
@@ -190,7 +190,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Versos originales · Parte III',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-poem-03.webp',
+      image: './assets/projects/illustrations/shalott-poem-03.webp',
       caption:
         'Pliego interior con la tercera parte del poema original en inglés.',
       aspect: 'portrait',
@@ -201,7 +201,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Poemario Ilustrado · Elemento arquitectónico',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-illus-04.webp',
+      image: './assets/projects/illustrations/shalott-illus-04.webp',
       caption:
         'Detalle arquitectónico de arcadas medievales integrado en el imaginario visual del poemario.',
       aspect: 'portrait',
@@ -212,7 +212,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Versos originales · Parte IV',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-poem-04.webp',
+      image: './assets/projects/illustrations/shalott-poem-04.webp',
       caption:
         'Pliego interior final con los versos de despedida de La Dama de Shalott.',
       aspect: 'portrait',
@@ -223,7 +223,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Poemario Ilustrado · Lámina de paisaje',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-illus-05.webp',
+      image: './assets/projects/illustrations/shalott-illus-05.webp',
       caption:
         'La torre sobre la isla de Shalott rodeada por las aguas que fluyen hacia Camelot.',
       aspect: 'portrait',
@@ -234,7 +234,7 @@ export const ILLUSTRATION_SECTION = {
       subtitle: 'Poemario Ilustrado · Lámina interior',
       section: '02 / Illustration',
       category: 'illustration',
-      image: '/assets/projects/illustrations/shalott-illus-06.webp',
+      image: './assets/projects/illustrations/shalott-illus-06.webp',
       caption:
         'La Dama de Shalott tejiendo en su telar la red mágica de sombras del mundo exterior.',
       aspect: 'portrait',
@@ -255,7 +255,7 @@ export const PRINTS_SECTION = {
       subtitle: 'Cartelería experimental',
       section: '03 / Prints',
       category: 'prints',
-      image: '/assets/projects/prints/poster-federico-1936.webp',
+      image: './assets/projects/prints/poster-federico-1936.webp',
       caption:
         'Cartel experimental que combina fotografía, caligrafía manuscrita y composición tipográfica en contraste bitonal.',
       aspect: 'portrait',
@@ -266,7 +266,7 @@ export const PRINTS_SECTION = {
       subtitle: 'Cartelería experimental',
       section: '03 / Prints',
       category: 'prints',
-      image: '/assets/projects/prints/poster-the-body.webp',
+      image: './assets/projects/prints/poster-the-body.webp',
       caption:
         'Composición gráfica en rosa y negro con tipografía gótica vertical y collage cinematográfico.',
       aspect: 'portrait',
@@ -277,7 +277,7 @@ export const PRINTS_SECTION = {
       subtitle: 'Cartelería experimental',
       section: '03 / Prints',
       category: 'prints',
-      image: '/assets/projects/prints/poster-these-boots.webp',
+      image: './assets/projects/prints/poster-these-boots.webp',
       caption:
         'Cartel editorial estructurado en retícula fotográfica modular sobre papel cálido.',
       aspect: 'portrait',
@@ -290,7 +290,7 @@ export const PRINTS_SECTION = {
       subtitle: 'Revista ficticia para marcas emergentes',
       section: '03 / Prints',
       category: 'prints',
-      image: '/assets/projects/prints/mag-dinosaur-cover.webp',
+      image: './assets/projects/prints/mag-dinosaur-cover.webp',
       caption:
         'Portada de la revista ficticia dedicada a dar visibilidad a marcas emergentes de diseño y joyería escultórica.',
       aspect: 'portrait',
@@ -301,7 +301,7 @@ export const PRINTS_SECTION = {
       subtitle: 'Editorial de producto y texto',
       section: '03 / Prints',
       category: 'prints',
-      image: '/assets/projects/prints/mag-dinosaur-interior.webp',
+      image: './assets/projects/prints/mag-dinosaur-interior.webp',
       caption:
         'Página interior con composición limpia de producto escultórico y columnas editoriales.',
       aspect: 'portrait',
@@ -312,7 +312,7 @@ export const PRINTS_SECTION = {
       subtitle: 'Revista ficticia · Tipografía y fotografía',
       section: '03 / Prints',
       category: 'prints',
-      image: '/assets/projects/prints/mag-hands-on.webp',
+      image: './assets/projects/prints/mag-hands-on.webp',
       caption:
         'Pliego editorial “Hands On” integrando titular condensado de alto impacto, fotografía y caja de texto asimétrica.',
       aspect: 'portrait',
@@ -323,7 +323,7 @@ export const PRINTS_SECTION = {
       subtitle: 'Vista de pliego completo',
       section: '03 / Prints',
       category: 'prints',
-      image: '/assets/projects/prints/mag-dinosaur-spread.webp',
+      image: './assets/projects/prints/mag-dinosaur-spread.webp',
       caption:
         'Visualización en doble página del diálogo entre fotografía de dirección artística y maquetación editorial.',
       aspect: 'landscape',
@@ -343,7 +343,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo visual · Devoción y ornamento',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/ref-01.webp',
+      image: './assets/projects/cyanotypes/ref-01.webp',
       caption:
         'Referencia visual de orfebrería sacra incorporada al archivo de Sacred Vanity.',
       aspect: 'square',
@@ -354,7 +354,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo visual · Textil devocional',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/ref-02.webp',
+      image: './assets/projects/cyanotypes/ref-02.webp',
       caption:
         'Referencia textil de iconografía devocional bordada con lentejuelas y metal.',
       aspect: 'square',
@@ -365,7 +365,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo visual · Indumentaria',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/ref-03.webp',
+      image: './assets/projects/cyanotypes/ref-03.webp',
       caption:
         'Descontextualización del velo y la cruz en la indumentaria contemporánea.',
       aspect: 'square',
@@ -376,7 +376,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo visual · Símbolo de estatus',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/ref-04.webp',
+      image: './assets/projects/cyanotypes/ref-04.webp',
       caption:
         'Elementos litúrgicos recontextualizados como ornamento y provocación en moda.',
       aspect: 'portrait',
@@ -389,7 +389,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Portada · Estampación cianotipia',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-portada.webp',
+      image: './assets/projects/cyanotypes/cyano-portada.webp',
       caption:
         'Portada del archivo impresa mediante emulsión cianotípica sobre tejido deshilachado.',
       aspect: 'square',
@@ -400,7 +400,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Proceso · Acetatos y matrices',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-negativos.webp',
+      image: './assets/projects/cyanotypes/cyano-negativos.webp',
       caption:
         'Negativos de alto contraste preparados para la insolación solar sobre tejido fotosensible.',
       aspect: 'square',
@@ -411,7 +411,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Soporte textil · Azul Prusia',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-burlap-edge.webp',
+      image: './assets/projects/cyanotypes/cyano-burlap-edge.webp',
       caption:
         'Experimentación matérica con las fibras y bordes deshilachados de arpillera impregnados en azul de Prusia.',
       aspect: 'square',
@@ -422,7 +422,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Estampación sobre soporte claro',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-seal-print.webp',
+      image: './assets/projects/cyanotypes/cyano-seal-print.webp',
       caption:
         'Prueba de sello y tipografía gótica en azul cianotipia.',
       aspect: 'square',
@@ -433,7 +433,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Prueba fotosensible sobre tela',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-veil-blue.webp',
+      image: './assets/projects/cyanotypes/cyano-veil-blue.webp',
       caption:
         'Traslación fotográfica del velo sagrado a cianotipia textil.',
       aspect: 'portrait',
@@ -444,7 +444,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo textil · Cianotipia',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-heart-linen.webp',
+      image: './assets/projects/cyanotypes/cyano-heart-linen.webp',
       caption:
         'Estampación azul cianotipia del Sagrado Corazón sobre tejido natural con contraste suave.',
       aspect: 'landscape',
@@ -455,7 +455,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo textil · Doble exposición',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-heart-indigo.webp',
+      image: './assets/projects/cyanotypes/cyano-heart-indigo.webp',
       caption:
         'Saturación intensa en azul de Prusia revelando la trama del tejido bajo el motivo devocional.',
       aspect: 'landscape',
@@ -466,7 +466,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo textil · Detalle de tejido',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-heart-weave.webp',
+      image: './assets/projects/cyanotypes/cyano-heart-weave.webp',
       caption:
         'Detalle cercano de la absorción del pigmento fotosensible en arpillera de trama abierta.',
       aspect: 'landscape',
@@ -477,7 +477,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo textil · Cianotipia',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-cross-beaded.webp',
+      image: './assets/projects/cyanotypes/cyano-cross-beaded.webp',
       caption:
         'Insolación del negativo de cruz enjoyada sobre tela tratada.',
       aspect: 'portrait',
@@ -488,7 +488,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo textil · Cianotipia',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-cross-raw.webp',
+      image: './assets/projects/cyanotypes/cyano-cross-raw.webp',
       caption:
         'Prueba positiva de cruz en azul cianotipia sobre tejido crudo.',
       aspect: 'portrait',
@@ -499,7 +499,7 @@ export const CYANOTYPES_SECTION = {
       subtitle: 'Archivo textil · Cianotipia',
       section: '04 / Cyanotypes',
       category: 'cyanotypes',
-      image: '/assets/projects/cyanotypes/cyano-mitre.webp',
+      image: './assets/projects/cyanotypes/cyano-mitre.webp',
       caption:
         'Representación fotosensible de mitra eclesiástica sobre tela azul.',
       aspect: 'square',
@@ -527,7 +527,7 @@ export const WIP_SECTION = {
       subtitle: 'TFG · Concepto',
       section: '05 / In Progress (TFG)',
       category: 'wip',
-      image: '/assets/projects/wip/concept-01.webp',
+      image: './assets/projects/wip/concept-01.webp',
       caption:
         'Imaginario pictórico prerrafaelita y caballeresco como punto de partida conceptual.',
       aspect: 'landscape',
@@ -538,7 +538,7 @@ export const WIP_SECTION = {
       subtitle: 'TFG · Concepto',
       section: '05 / In Progress (TFG)',
       category: 'wip',
-      image: '/assets/projects/wip/concept-02.webp',
+      image: './assets/projects/wip/concept-02.webp',
       caption:
         'Traducción de mangas acuchilladas y volúmenes medievales a la moda contemporánea.',
       aspect: 'landscape',
@@ -549,7 +549,7 @@ export const WIP_SECTION = {
       subtitle: 'TFG · Concepto',
       section: '05 / In Progress (TFG)',
       category: 'wip',
-      image: '/assets/projects/wip/concept-03.webp',
+      image: './assets/projects/wip/concept-03.webp',
       caption:
         'Pervivencia de tocados cónicos y estética medieval en producciones audiovisuales.',
       aspect: 'landscape',
@@ -562,7 +562,7 @@ export const WIP_SECTION = {
       subtitle: 'Visual Research · Formato prensa rosa',
       section: '05 / In Progress (TFG)',
       category: 'wip',
-      image: '/assets/projects/wip/research-01-britney.webp',
+      image: './assets/projects/wip/research-01-britney.webp',
       caption:
         'Referente gráfico de revistas juveniles y prensa pop de finales de los 90 y principios de los 2000.',
       aspect: 'portrait',
@@ -573,7 +573,7 @@ export const WIP_SECTION = {
       subtitle: 'Visual Research · Estética editorial',
       section: '05 / In Progress (TFG)',
       category: 'wip',
-      image: '/assets/projects/wip/research-02-scoop.webp',
+      image: './assets/projects/wip/research-02-scoop.webp',
       caption:
         'Referencia de composición de página, tipografía y recortes de estilismo (“dress it up”).',
       aspect: 'portrait',
@@ -584,7 +584,7 @@ export const WIP_SECTION = {
       subtitle: 'Visual Research · Referencia principal',
       section: '05 / In Progress (TFG)',
       category: 'wip',
-      image: '/assets/projects/wip/research-03-sanctuary.webp',
+      image: './assets/projects/wip/research-03-sanctuary.webp',
       caption:
         'Primera referencia del proyecto: la revista Sanctuary de Cher (1995), donde lo gótico y medieval dialoga con el catálogo pop.',
       aspect: 'landscape',
@@ -596,7 +596,7 @@ export const WIP_SECTION = {
     subtitle: 'Imaginario prerrafaelita, cine, pasarela y prensa',
     section: '05 / In Progress (TFG)',
     category: 'wip',
-    image: '/assets/projects/wip/moodboard-composite.webp',
+    image: './assets/projects/wip/moodboard-composite.webp',
     caption:
       'Collage de investigación visual reuniendo pintura prerrafaelita, fotogramas cinematográficos, pasarela contemporánea, paleta cromática y catálogos de los 90.',
     aspect: 'landscape',
@@ -608,7 +608,7 @@ export const WIP_SECTION = {
       subtitle: 'Experimentación gráfica',
       section: '05 / In Progress (TFG)',
       category: 'wip',
-      image: '/assets/projects/wip/exp-fatum-fortes.webp',
+      image: './assets/projects/wip/exp-fatum-fortes.webp',
       caption:
         'Grabado y prueba tipográfica “Fatum Fortes Adiuvat” en alto contraste azul oscuro y granate.',
       aspect: 'portrait',
@@ -619,7 +619,7 @@ export const WIP_SECTION = {
       subtitle: 'Dirección de arte',
       section: '05 / In Progress (TFG)',
       category: 'wip',
-      image: '/assets/projects/wip/exp-helmet.webp',
+      image: './assets/projects/wip/exp-helmet.webp',
       caption:
         'Composición de dirección de arte fusionando armadura medieval metálica con filigranas orgánicas.',
       aspect: 'landscape',
@@ -630,7 +630,7 @@ export const WIP_SECTION = {
       subtitle: 'Sección de moda “dress it up”, “put it on”',
       section: '05 / In Progress (TFG)',
       category: 'wip',
-      image: '/assets/projects/wip/exp-figurin.webp',
+      image: './assets/projects/wip/exp-figurin.webp',
       caption:
         'Bocetos de un figurín y sus texturas metálicas y denim, para su posterior formalización para la sección de moda “dress it up”, “put it on”.',
       aspect: 'portrait',
@@ -642,7 +642,7 @@ export const WIP_SECTION = {
     subtitle: 'Prototipo gráfico · Work In Progress',
     section: '05 / In Progress (TFG)',
     category: 'wip',
-    image: '/assets/projects/wip/proto-polaines.webp',
+    image: './assets/projects/wip/proto-polaines.webp',
     caption:
       'Prototipo gráfico para la revista ficticia del TFG reinterpretando las polainas medievales bajo códigos de cultura sneaker y prensa pop.',
     aspect: 'portrait',
